@@ -1,0 +1,135 @@
+body{
+    background-color: bisque;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.titre h1{
+    text-align: center;
+    color: gray;
+}
+.titre{
+    border-bottom: 2px solid grey;
+}
+.intro p{
+margin: 50px 0px 50px 0px;
+  text-align: center;
+  font-weight: 600;
+  color: gray;
+}
+.forum {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.forum input{
+    border: none;
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin-right: 15px ;
+}
+.forum select{
+    border: none;
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin-left: 15px ;
+}
+.info-perso{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0px 40px 0px;
+}
+
+.parent1{
+    display: flex;
+    justify-content: center;
+    
+}
+.P1contenaire1{
+    display: flex;
+    flex-direction: column;
+    margin: 0px 50px 0px 50px;
+}
+.P1contenaire2{
+    display: flex;
+    flex-direction: column;
+     margin: 0px 50px 0px 50px;
+}
+.P1contenaire1 input{
+    padding: 8px ;
+    width: 100px;
+    border-radius: 20px;
+}
+.P1contenaire2 input{
+    padding: 8px ;
+    width: 100px;
+    border-radius: 20px;
+}
+.P2contenaire1 input{
+    padding: 8px ;
+    width: 100px;
+    border-radius: 20px;
+}
+.P2contenaire2 input{
+    padding: 8px ;
+    width: 100px;
+    border-radius: 20px;
+}
+
+.parent2{
+    display: flex;
+    justify-content: center;
+}
+.P2contenaire1{
+    display: flex;
+    flex-direction: column;
+    margin: 0px 50px 0px 50px;
+}
+.P2contenaire2{
+    display: flex;
+    flex-direction: column;
+     margin: 0px 50px 0px 50px;
+}
+.calcule{
+    display: flex;
+    justify-content: center;
+}
+.calcule button{
+    margin-top: 30px ;
+    background-color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px 40px;
+}
+.calcule button:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    transition: 0.3s ease;
+}
+.parent3{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    
+}
+.parent4{
+    display: flex;
+    justify-content: center;
+    
+}
+.unites{
+    margin: 20px ;
+    padding: 0px 50px 0px 50px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.moyen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 150px ;
+}

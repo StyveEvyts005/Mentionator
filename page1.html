@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mentinator</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style1.css">
+    </head>
+    <body>
+        <div class="titre">
+        <h1>Mentionator</h1>
+        </div>
+           <div class="intro">
+              <p>Bonjour! Cette site va vous permettre de calculer 
+               votre moyen et predire votre Mention en examen</p>
+           </div>
+
+           <div class="forum">
+              <input type="text" id="name" placeholder=" Nom et Prenom">
+               <select id="select">
+               <option>Choisissez votre serie...</option>
+               <option>Serie A1</option>
+               <option>Serie A2</option>
+              </select>
+           </div>
+
+
+             <div class="info-perso">
+              <p id="p1">Nom et prenom: </p>
+              <p id="p2">Serie:</p>
+             </div>
+
+
+           <div class="parent1">
+              <div class="P1contenaire1">
+                 <label>Philosophie</label>
+                  <input type="number" id="NotePHL"><br>
+                 <label>Histo-Geo</label>
+                  <input type="number" id="NoteHG"><br>
+                 <label>Malagasy</label>
+                  <input type="number" id="NoteMG"><br>
+              </div>
+
+
+              <div class="P1contenaire2">
+                <label>Mathematique</label>
+                  <input type="number" id="NoteMT"><br>
+                 <label>Physique</label>
+                  <input type="number" id="NotePHS"><br>
+                 <label>Science</label>
+                  <input type="number" id="NoteSVT"><br>
+              </div>
+
+          </div>
+
+
+          <div class="parent2">
+
+              <div class="P2contenaire1">
+                <label>Francais</label>
+                  <input type="number" id="NoteFR"><br>
+                 <label>Anglais</label>
+                  <input type="number" id="NoteANG"><br>
+               </div>
+
+
+               <div class="P2contenaire2">
+                 <label>EPS</label>
+                  <input type="number" id="NoteEPS"><br>
+               </div>
+
+           </div>
+
+
+           <div class="calcule">
+            <button onclick="calculer()">Calculer</button>
+           </div>
+
+
+           <div class="parent3">
+               <div class="unites">
+                    <h1>Unites 1</h1>
+                    <p id="CofPHL">Philosophie:</p>
+                    <p id="CofHG">Histo-Geo:</p>
+                    <p id="CofMG">Malagasy:</p>
+               </div>
+
+
+               <div class="unites">
+                    <h1>Unites 2</h1>
+                    <p id="CofMT">Mathematique:</p>
+                    <p id="CofPHS">Physique:</p>
+                    <p id="CofSVT">Science:</p>
+               </div>
+           </div>
+
+
+           <div class="parent4">
+
+               <div class="unites">
+                    <h1>Unites 3</h1>
+                    <p id="CofFR">Francais:</p>
+                    <p id="CofANG">Anglais:</p>
+               </div>
+
+                <div class="unites">
+                    <h1>Unites 4</h1>
+                    <p id="CofEPS">EPS:</p>
+               </div>
+
+           </div>
+           <div class="moyen">
+           <h1 id="Moyen">Moyen:</h1>
+           </div>
+        <script src="script1.js"></script>
+    </body>
+
+</html>
